@@ -1,0 +1,62 @@
+[
+  {
+    "tx_id": "TX002",
+    "symbol": "AAPL",
+    "date": "2026-07-15",
+    "side": "BUY",
+    "quantity": 50.0,
+    "unit_price": 225.0,
+    "broker": "Moomoo",
+    "fee": 1.8
+  },
+  {
+    "tx_id": "TX003",
+    "symbol": "AAPL",
+    "date": "2026-09-20",
+    "side": "SELL",
+    "quantity": 30.0,
+    "unit_price": 240.0,
+    "broker": "Moomoo",
+    "fee": 2.2
+  },
+  {
+    "tx_id": "TX004",
+    "symbol": "MSFT",
+    "date": "2026-08-05",
+    "side": "BUY",
+    "quantity": 40.0,
+    "unit_price": 420.0,
+    "broker": "Syfe",
+    "fee": 2.0
+  },
+  {
+    "tx_id": "TX005",
+    "symbol": "NVDA",
+    "date": "2026-08-18",
+    "side": "BUY",
+    "quantity": 60.0,
+    "unit_price": 135.0,
+    "broker": "Longbridge",
+    "fee": 1.99
+  },
+  {
+    "tx_id": "TX006",
+    "symbol": "NVDA",
+    "date": "2026-10-12",
+    "side": "SELL",
+    "quantity": 20.0,
+    "unit_price": 122.0,
+    "broker": "Longbridge",
+    "fee": 1.5
+  },
+  {
+    "tx_id": "TX007",
+    "symbol": "D05.SI",
+    "date": "2026-09-01",
+    "side": "BUY",
+    "quantity": 300.0,
+    "unit_price": 36.5,
+    "broker": "Moomoo",
+    "fee": 1.6
+  }
+]

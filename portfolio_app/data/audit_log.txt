@@ -1,0 +1,8 @@
+2026-12-10 09:00:00 | SYSTEM | Initialized file-based portfolio storage (JSON/CSV/TXT).
+2026-12-13 03:08:07 | INFO | Refreshed market prices and recomputed portfolio performance.
+2026-12-13 03:08:08 | INFO | Refreshed market prices and recomputed portfolio performance.
+2026-12-13 03:08:10 | INFO | Refreshed market prices and recomputed portfolio performance.
+2026-12-13 03:08:15 | ERROR | Invalid transaction input: could not convert string to float: ''
+2026-12-13 03:14:28 | ERROR | Transaction ID and stock symbol are required.
+2026-12-13 03:15:06 | INFO | Updated transaction TX001.
+2026-12-13 03:15:12 | INFO | Deleted transaction TX001.

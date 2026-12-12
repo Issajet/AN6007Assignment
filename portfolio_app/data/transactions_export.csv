@@ -1,0 +1,7 @@
+tx_id,symbol,date,side,quantity,unit_price,broker,fee
+TX002,AAPL,2026-07-15,BUY,50.0,225.0,Moomoo,1.8
+TX003,AAPL,2026-09-20,SELL,30.0,240.0,Moomoo,2.2
+TX004,MSFT,2026-08-05,BUY,40.0,420.0,Syfe,2.0
+TX005,NVDA,2026-08-18,BUY,60.0,135.0,Longbridge,1.99
+TX006,NVDA,2026-10-12,SELL,20.0,122.0,Longbridge,1.5
+TX007,D05.SI,2026-09-01,BUY,300.0,36.5,Moomoo,1.6

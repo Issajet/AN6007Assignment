@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: solopulse-portfolio-demo
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    healthCheckPath: /
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: PORTFOLIO_SESSION_ISOLATION
+        value: "true"
+      - key: PORTFOLIO_DATA_DIR
+        value: /var/data
+    disk:
+      name: solopulse-portfolio-data
+      mountPath: /var/data
+      sizeGB: 1
